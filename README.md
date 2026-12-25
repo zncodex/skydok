@@ -3,13 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/zncodex/skydok?style=for-the-badge&amp;labelColor=24292F&amp;color=2DA44E&amp;logo=github&amp;logoColor=white&amp;label=release" alt="Latest release"></a>
-  <a href="../../releases"><img src="https://img.shields.io/github/downloads/zncodex/skydok/total?style=for-the-badge&amp;labelColor=24292F&amp;color=2DA44E&amp;logo=github&amp;logoColor=white&amp;label=downloads" alt="Downloads"></a>
-  <a href="../../stargazers"><img src="https://img.shields.io/github/stars/zncodex/skydok?style=for-the-badge&amp;labelColor=24292F&amp;color=2DA44E&amp;logo=github&amp;logoColor=white&amp;label=stars" alt="Stars"></a><br>
-  <a href="#start-in-half-a-minute"><img src="https://img.shields.io/badge/Windows-11-0969DA?style=for-the-badge&amp;labelColor=24292F&amp;color=0969DA" alt="Windows 11"></a>
-  <a href="#light-as-air"><img src="https://img.shields.io/badge/built_with-Rust-0969DA?style=for-the-badge&amp;labelColor=24292F&amp;color=0969DA&amp;logo=rust&amp;logoColor=white" alt="Built with Rust"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-personal_use-0969DA?style=for-the-badge&amp;labelColor=24292F&amp;color=0969DA" alt="License: free for personal use"></a>
-  <a href="https://ko-fi.com/zncodex"><img src="https://img.shields.io/badge/Ko--fi-zncodex-0969DA?style=for-the-badge&amp;labelColor=24292F&amp;color=0969DA&amp;logo=kofi&amp;logoColor=white" alt="Ko-fi"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/release-v1.0.0-blue?logo=github" alt="Release 1.0.0"></a>
+  <a href="#start-in-half-a-minute"><img src="https://img.shields.io/badge/platform-Windows%2011-0078D4" alt="Platform: Windows 11"></a>
+  <a href="#light-as-air"><img src="https://img.shields.io/badge/built%20with-Rust-orange?logo=rust" alt="Built with Rust"></a>
+  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-free%20for%20personal%20use-brightgreen" alt="License: free for personal use"></a>
+  <a href="https://github.com/zncodex"><img src="https://img.shields.io/badge/author-zncodex-181717?logo=github" alt="Author: zncodex"></a>
+  <a href="https://ko-fi.com/zncodex"><img src="https://img.shields.io/badge/Ko--fi-support-29ABE0?logo=kofi&amp;logoColor=white" alt="Support on Ko-fi"></a>
 </p>
 
 <h1 align="center">Your desktop called. It wants its space back.</h1>
