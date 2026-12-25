@@ -1,0 +1,62 @@
+Skydok Licence
+
+Copyright (c) 2026 zncodex. All rights reserved.
+
+This version of Skydok is free of charge for personal use only. Skydok stays
+the property of its author.
+
+1. What you may do
+   - Install and use Skydok free of charge for yourself, on as many of your own
+     computers as you like. Personal use means private use that does not serve a
+     business.
+   - Keep a backup copy for yourself.
+   - Show others where to get it: send them the link to the official page,
+     https://github.com/zncodex.
+
+2. What you may not do without written permission from the author
+   - Use Skydok for a business: at work, in a company, an organisation or a
+     public office, or to earn money.
+   - Distribute Skydok in any way. Do not give, send or lend copies to others,
+     not even free of charge, and do not offer it on a website, in a store, on a
+     download page, on a shared drive or in a collection of programs. Only
+     zncodex distributes Skydok.
+   - Sell or rent Skydok, or include it in something else.
+   - Change Skydok, or publish a changed version of it.
+   - Publish Skydok under another name, or say that you made it.
+   - Use the name "Skydok" or its logos for another product.
+   - Take Skydok apart to get its source code, except where the law gives you
+     that right.
+
+3. Source code
+   If you can see the source code of Skydok, that alone gives you no right to
+   copy, change or publish it.
+
+4. Parts made by others
+   Skydok contains open source libraries, icons, flags and a font. They belong
+   to their authors and stay under their own licences. Nothing here limits the
+   rights that those licences give you.
+
+5. Support
+   Payments through ko-fi.com are voluntary gifts. They buy no licence and no
+   extra rights.
+
+6. No warranty and no liability
+   You use Skydok at your own risk. It is provided "as is", without warranty
+   of any kind: nobody promises that it is free of errors, that it always
+   works, or that it suits your computer.
+   As far as the law allows, the author is not responsible for anything that
+   goes wrong through using Skydok or through not being able to use it. This
+   includes lost or damaged files and settings, problems with Windows, with
+   other programs or with the computer itself, lost time and lost income.
+
+7. Later versions
+   This licence is for the version of Skydok that it comes with. Later versions
+   may have other terms, and they or some of their features may cost money. A
+   version that you received free of charge stays free of charge for your
+   personal use.
+
+8. End of this licence
+   If you break these terms, your right to use Skydok ends and you must delete
+   your copies.
+
+Contact: zncodex@gmail.com
